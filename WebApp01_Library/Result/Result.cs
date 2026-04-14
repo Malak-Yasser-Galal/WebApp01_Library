@@ -1,0 +1,9 @@
+﻿namespace WebApp01_Library.Result
+{
+    public class Result<T>
+    {
+        public bool Success { get; set; }
+        public string Message { get; set; } = string.Empty;
+        public T? Data { get; set; }
+    }
+}
